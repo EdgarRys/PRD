@@ -1,0 +1,28 @@
+Type: Package
+Package: PRD
+Title: The Policy Rules Database (PRD)
+Version: 0.1.0
+Authors@R: c(
+    person("Edgar", "Reyes", email = "edgar.reyes015@gmail.com", role = c("aut", "cre")),
+    person("Federal Reserve Bank of Atlanta, Advancing Careers for Low-Income Families", role = c("ctb", "cph"),
+           comment = "Original Policy Rules Database and Benefits Calculator code"))
+Description: Wraps the Federal Reserve Bank of Atlanta's Policy Rules
+    Database (PRD), which contains rules and provisions for major federal and
+    state public assistance programs, taxes, and tax credits. Create
+    household data frames, estimate a minimum household budget, and apply
+    the benefits and tax rules to them.
+License: GPL-3
+Imports:
+    dplyr,
+    matrixStats,
+    tidyr,
+    utils
+Suggests:
+    knitr,
+    rmarkdown
+VignetteBuilder:
+    knitr
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+RoxygenNote: 7.3.1
